@@ -14,3 +14,4 @@ Scenario based description of each provided services and API documentation
 * Other Utilites
   * Filesystem Scanning
   * Random Number Generation
+  * UUID Supplemental
